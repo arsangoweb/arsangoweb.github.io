@@ -343,6 +343,28 @@ main h1, main h2, main h3, .button, .contact-action strong {
   background: var(--white);
 }
 
+.stage-grid > .stage-plan { padding: 0; }
+.stage-plan > a {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  padding: clamp(1rem, 3vw, 1.65rem);
+  border-radius: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+.stage-plan > a:focus-visible { outline-offset: -4px; }
+.stage-plan > a:active { background: #78f7c91a; }
+.stage-plan-action {
+  margin-top: auto;
+  padding-top: .9rem;
+  color: var(--green);
+  font-size: .95rem;
+  font-weight: 720;
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
+
 .stage-grid p { margin-top: .75rem; }
 .stage-grid > article:target, .services-list > .service:target {
   border-color: #82a993;
@@ -1526,7 +1548,8 @@ footer.site-footer .social-links a:hover {
       }
     }
     .home-page main > .section .section-heading,
-.interior-collection .section-heading {
+    .interior-collection .section-heading,
+    .stage-plan {
       animation: arsan-seccion-entrada linear both;
       animation-timeline: view();
       animation-range: entry 0% cover 24%;
@@ -2565,9 +2588,27 @@ footer.site-footer .social-links a:hover {
       <div class="wrap">
         <div class="section-heading"><p class="eyebrow"><span></span> Planes</p><h2 id="inicio-planes">Asesoría según tu etapa</h2></div>
         <div class="stage-grid">
-          <article><h3>Abrir un consultorio</h3><p>Organiza la documentación inicial y define una distribución acorde con los servicios que vas a ofrecer.</p></article>
-          <article><h3>Formalizar tu establecimiento</h3><p>Revisa los requisitos vigentes y prepara tu proceso de categorización o recategorización sanitaria.</p></article>
-          <article><h3>Modernizar tu clínica</h3><p>Revisa tus procesos de atención, la bioseguridad y el equipamiento que necesitas para mejorar la operación.</p></article>
+          <article class="stage-plan">
+            <a href="#planes/pln-01" aria-labelledby="etapa-abrir etapa-abrir-accion">
+              <h3 id="etapa-abrir">Abrir un consultorio</h3>
+              <p>Organiza la documentación inicial y define una distribución acorde con los servicios que vas a ofrecer.</p>
+              <span class="stage-plan-action" id="etapa-abrir-accion">Ver plan 1</span>
+            </a>
+          </article>
+          <article class="stage-plan">
+            <a href="#planes/pln-02" aria-labelledby="etapa-formalizar etapa-formalizar-accion">
+              <h3 id="etapa-formalizar">Formalizar tu establecimiento</h3>
+              <p>Revisa los requisitos vigentes y prepara tu proceso de categorización o recategorización sanitaria.</p>
+              <span class="stage-plan-action" id="etapa-formalizar-accion">Ver plan 2</span>
+            </a>
+          </article>
+          <article class="stage-plan">
+            <a href="#planes/pln-09" aria-labelledby="etapa-modernizar etapa-modernizar-accion">
+              <h3 id="etapa-modernizar">Modernizar tu clínica</h3>
+              <p>Revisa tus procesos de atención, la bioseguridad y el equipamiento que necesitas para mejorar la operación.</p>
+              <span class="stage-plan-action" id="etapa-modernizar-accion">Ver plan 9</span>
+            </a>
+          </article>
         </div>
         <div class="actions"><a class="button outline" href="#planes/etapas-titulo">Ver los 11 planes</a></div>
       </div>
@@ -4210,8 +4251,9 @@ footer.site-footer .social-links a:hover {
   }
 
   function selectPlan(tab) {
+    const panel = document.getElementById(tab.getAttribute('aria-controls'));
     const current = tab.parentElement.querySelector('[aria-selected="true"]');
-    if (current === tab) return;
+    if (current === tab) return panel;
 
     current.setAttribute('aria-selected', 'false');
     current.tabIndex = -1;
@@ -4219,7 +4261,8 @@ footer.site-footer .social-links a:hover {
 
     tab.setAttribute('aria-selected', 'true');
     tab.tabIndex = 0;
-    document.getElementById(tab.getAttribute('aria-controls')).hidden = false;
+    panel.hidden = false;
+    return panel;
   }
 
   function moveBetweenPlans(event, tab) {
@@ -4238,17 +4281,15 @@ footer.site-footer .social-links a:hover {
     options[next].focus();
   }
 
-  function scrollToSection(anchor, focus) {
-    const section = anchor && document.getElementById(anchor);
+  function scrollToSection(anchor) {
+    let section = anchor && document.getElementById(anchor);
     if (section) {
-      if (section.matches('.catalogue-tab')) selectPlan(section);
-      if (focus) {
-        if (!section.hasAttribute('tabindex')) section.setAttribute('tabindex', '-1');
-        section.focus({preventScroll:true});
-      }
-      section.scrollIntoView();
+      if (section.matches('.catalogue-tab')) section = selectPlan(section);
+      if (!section.hasAttribute('tabindex')) section.setAttribute('tabindex', '-1');
+      section.focus({preventScroll:true});
+      section.scrollIntoView({block: 'start'});
     } else {
-      if (focus) document.querySelector('main')?.focus({preventScroll:true});
+      document.querySelector('main')?.focus({preventScroll:true});
       window.scrollTo(0,0);
     }
   }
@@ -4271,7 +4312,7 @@ footer.site-footer .social-links a:hover {
       connectPage();
     }
     setMenu(false);
-    scrollToSection(section,true);
+    scrollToSection(section);
   }
 
   document.documentElement.classList.add('interactive');
