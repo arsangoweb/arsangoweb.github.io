@@ -244,6 +244,21 @@ main h1, main h2, main h3, .button, .contact-action strong {
   background: var(--mint);
 }
 
+.complaints-access {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.complaints-access > div { flex: 1 1 18rem; min-inline-size: 0; }
+.complaints-cover {
+  inline-size: min(100%, 7.5rem);
+  block-size: auto;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+}
+
 @media (max-width: 55rem) {
   .interactive #navigation {
     grid-template-columns: repeat(2, minmax(0, 1fr));
