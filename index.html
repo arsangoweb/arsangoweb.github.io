@@ -2315,7 +2315,7 @@ footer.site-footer .social-links a:hover {
       mask-image: linear-gradient(90deg, transparent, #000 13%);
     }
     .feature-courses .feature-frame { clip-path: ellipse(109% 151% at 94% 99%); }
-    .feature-courses .feature-frame img { object-position: 39% 42%; }
+    .feature-courses .feature-frame img { object-position: center 42%; }
     .feature-courses .feature-arc { width: 65%; opacity: .66; }
     .feature-page .feature-courses h1 { font-size: clamp(2.45rem, 4.15vw, 4.8rem); }
     .feature-course-topics {
@@ -2332,7 +2332,7 @@ footer.site-footer .social-links a:hover {
       text-align: center;
       gap: .34rem;
       padding: .2rem .34rem;
-      color: #eafff7;
+      color: var(--ink);
       font-size: clamp(.76rem, 1.08vw, 1rem);
       font-weight: 650;
       line-height: 1.22;
@@ -2421,6 +2421,18 @@ footer.site-footer .social-links a:hover {
     .feature-content .feature-cards article:focus-within { border-color: #95ffdd; }
     .feature-page .feature-content [id] { scroll-margin-top: 2rem; }
 
+    @media (min-width: 55.01rem) {
+      .feature-page .feature-courses .wrap { padding-block-end: clamp(5.4rem, 8vw, 9rem); }
+    }
+    @media (min-width: 55.01rem) and (max-width: 86rem) {
+      .site-header #navigation a[href="#cursos"] {
+        max-inline-size: 9rem;
+        white-space: normal;
+        text-wrap: balance;
+        text-align: center;
+        line-height: 1.2;
+      }
+    }
     @media (max-width: 66rem) {
       .feature-page .feature-hero .wrap { gap: 1.1rem; }
       .feature-page .feature-hero h1 { font-size: clamp(2.35rem, 4.75vw, 4.2rem); }
@@ -2497,7 +2509,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -2619,7 +2631,7 @@ footer.site-footer .social-links a:hover {
     <section class="section courses" aria-labelledby="inicio-cursos">
       <div class="wrap">
         <div class="section-heading split">
-          <div><p class="eyebrow"><span></span> Cursos</p><h2 id="inicio-cursos">Capacitación en video</h2></div>
+          <div><p class="eyebrow"><span></span> Capacitaciones y cursos</p><h2 id="inicio-cursos">Capacitación en video</h2></div>
           <p>Explora nuestros videos sobre autoclaves y la guía visual de selección de equipos.</p>
         </div>
         <div class="course-grid">
@@ -2645,7 +2657,7 @@ footer.site-footer .social-links a:hover {
             <div class="card-body"><h3>Antes de elegir un autoclave</h3><p>Selección, trazabilidad y control · Guía visual</p></div>
           </article>
         </div>
-        <div class="actions"><a class="button outline" href="#cursos">Ver cursos y recursos</a></div>
+        <div class="actions"><a class="button outline" href="#cursos">Ver capacitaciones y cursos</a></div>
       </div>
     </section>
 
@@ -2699,7 +2711,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas" aria-current="page">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -2793,7 +2805,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos" aria-current="location">Cursos</a>
+        <a href="#cursos" aria-current="location">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -2803,10 +2815,10 @@ footer.site-footer .social-links a:hover {
   <main id="contenido" tabindex="-1">
     <section class="section detail interior-detail" aria-labelledby="detalle-titulo">
       <div class="wrap">
-        <a class="back-link" href="#cursos">Volver a Cursos</a>
+        <a class="back-link" href="#cursos">Volver a capacitaciones y cursos</a>
         <div class="detail-layout">
           <div class="detail-copy">
-            <p class="eyebrow"><span></span> Cursos</p>
+            <p class="eyebrow"><span></span> Capacitaciones y cursos</p>
             <h1 id="detalle-titulo">Autoclave clase B</h1>
             <p class="detail-lead">Video breve de ArSan Go sobre esterilización dental.</p>
 
@@ -2853,7 +2865,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos" aria-current="location">Cursos</a>
+        <a href="#cursos" aria-current="location">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -2863,10 +2875,10 @@ footer.site-footer .social-links a:hover {
   <main id="contenido" tabindex="-1">
     <section class="section detail interior-detail" aria-labelledby="detalle-titulo">
       <div class="wrap">
-        <a class="back-link" href="#cursos">Volver a Cursos</a>
+        <a class="back-link" href="#cursos">Volver a capacitaciones y cursos</a>
         <div class="detail-layout">
           <div class="detail-copy">
-            <p class="eyebrow"><span></span> Cursos</p>
+            <p class="eyebrow"><span></span> Capacitaciones y cursos</p>
             <h1 id="detalle-titulo">Autoclave clase S</h1>
             <p class="detail-lead">Video breve de ArSan Go sobre esterilización dental.</p>
 
@@ -2913,7 +2925,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto" aria-current="page">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -3012,7 +3024,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -3062,7 +3074,7 @@ footer.site-footer .social-links a:hover {
   </footer>
 </template>
 
-<template data-arsan-page="cursos" data-title="Cursos | ArSan Go" data-body-class="interior-page showcase-page feature-page">
+<template data-arsan-page="cursos" data-title="Capacitaciones y cursos | ArSan Go" data-body-class="interior-page showcase-page feature-page">
 <a class="skip" href="#cursos/contenido">Saltar al contenido</a>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -3080,7 +3092,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos" aria-current="page">Cursos</a>
+        <a href="#cursos" aria-current="page">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -3092,7 +3104,7 @@ footer.site-footer .social-links a:hover {
       <div class="feature-arc" aria-hidden="true"></div>
       <div class="wrap">
         <div class="interior-copy">
-          <p class="eyebrow"><span></span> Cursos</p>
+          <p class="eyebrow"><span></span> Capacitaciones y cursos</p>
           <h1 id="cursos-titulo">Videos de referencia y <em>capacitaciones</em></h1>
           <p class="interior-lead">Consulta nuestros videos sobre autoclaves y solicita una capacitación para tu equipo en temas de gestión odontológica y bioseguridad.</p>
           <ul class="feature-course-topics"><li><svg class="showcase-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="m10 11 5 3-5 3zm-6-4L19 3M7 4l3 3m4-5 3 3"/></svg> <span>Videos especializados</span></li><li><svg class="showcase-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-6 10 6-10 6zM6 12v5c4 3 8 3 12 0v-5m4-3v7"/></svg> <span>Capacitaciones para tu equipo</span></li><li><svg class="showcase-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6zm-3 10h6m-3-3v6"/></svg> <span>Bioseguridad y esterilización</span></li></ul>
@@ -3103,7 +3115,7 @@ footer.site-footer .social-links a:hover {
         </div>
       </div>
       <figure class="feature-media">
-        <div class="feature-frame"><img src="./cursos-portada.webp" alt="Profesional de odontología con equipo de protección y un autoclave" fetchpriority="high"></div>
+        <div class="feature-frame"><img src="./capacitaciones-portada.webp" width="1536" height="1147" alt="Equipo odontológico en una capacitación de ArSan Go sobre bioseguridad y gestión" fetchpriority="high"></div>
       </figure>
       <div class="showcase-wave" aria-hidden="true"></div>
       <div class="showcase-wave showcase-wave--echo" aria-hidden="true"></div>
@@ -3187,7 +3199,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos" aria-current="location">Cursos</a>
+        <a href="#cursos" aria-current="location">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -3197,10 +3209,10 @@ footer.site-footer .social-links a:hover {
   <main id="contenido" tabindex="-1">
     <section class="section detail interior-detail" aria-labelledby="detalle-titulo">
       <div class="wrap">
-        <a class="back-link" href="#cursos">Volver a Cursos</a>
+        <a class="back-link" href="#cursos">Volver a capacitaciones y cursos</a>
         <div class="detail-layout">
           <div class="detail-copy">
-            <p class="eyebrow"><span></span> Cursos</p>
+            <p class="eyebrow"><span></span> Capacitaciones y cursos</p>
             <h1 id="detalle-titulo">Guía de selección de autoclaves</h1>
             <p class="detail-lead">Guía visual sobre selección de autoclaves, trazabilidad y control de calidad.</p>
             <div class="actions"><a class="button outline" href="./guia-autoclave.jpg">Abrir imagen original</a></div>
@@ -3247,7 +3259,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -3316,7 +3328,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -3400,7 +3412,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes" aria-current="page">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -3829,7 +3841,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -3909,7 +3921,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos" aria-current="page">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -4019,7 +4031,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios" aria-current="page">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
@@ -4126,7 +4138,7 @@ footer.site-footer .social-links a:hover {
         <a href="#servicios">Servicios</a>
         <a href="#planes">Planes</a>
         <a href="#productos">Productos</a>
-        <a href="#cursos">Cursos</a>
+        <a href="#cursos">Capacitaciones y cursos</a>
         <a href="#contacto">Contacto</a>
         <a href="#alianzas">Alianzas <span class="nav-partners">– Partners</span></a>
       </nav>
